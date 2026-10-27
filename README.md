@@ -15,34 +15,40 @@ Meus valores fundamentais estão pautados na **proteção de ativos, integridade
 ## 🏆 Certificações Concluídas
 *   **Analista de Suporte N1: Do Zero ao Primeiro Emprego (Prático)** – Udemy
     *   *Escopo:* Gerenciamento prático de incidentes e requisições, arquitetura de sistemas operacionais, troubleshooting de hardware, atendimento ao usuário final e fluxos operacionais de Service Desk.
-    * **Acesse a Trilha:** [📂 Explorar Pasta Analista de Suporte N1](https://github.com/michaelrodrigues83/suporte-tecnico-n1-practices)
-      
+    * **Acesse a Trilha:** [📂 Explorar Pasta Analista de Suporte N1](https://github.com)
+
 *   **Sensibilização para a Segurança Digital** – Cisco Networking Academy / FATEC Araraquara
     *   *ID do Certificado:* 9bf3c422-3d28-4783-9d43-15b304f4e011
-    *   *Escopo:* Fundamentos de segurança da informação, engenharia social, proteção de ativos e conscientização cibernética institucional.
+    *   *Escopo:* Fundamentos de segurança da informação, engenharia social, proteção de ativos e conscientização cibernética institutional.
+
+*   **Princípios da Ética na Era da Inteligência Artificial** – FGV Online (Fundação Getulio Vargas)
+    *   *ID do Certificado:* 15242606.45543.OEG_PEEIA_25-1
+    *   *Escopo:* Fundamentos éticos aplicados às novas tecnologias, responsabilidade no uso de dados, tomada de decisão algorítmica e governança ética no ecossistema digital.
+
+*   **Safety & Security [DL-00-D02]** – Open Education and Development Group (OpenEDG)
+    *   *Escopo:* Princípios essenciais de cibersegurança, proteção de dados pessoais (Consumer Privacy), ciclo de identidade digital e conscientização em segurança da informação (Security Awareness).
+    * **Validar Credencial:** [🏅 Exibir Badge no Credly](https://www.credly.com/earner/earned/badge/6696f618-d16e-4dca-959e-23b83e1542ea)
 
 ---
 1. **Segurança da Informação & Governança (ISO/IEC 27001):**
    * **Curso Oficial:** *ISO 27001: Curso completo para certificação EXIN ISFS!* via Udemy.
    * **Foco Prático:** Estruturação de Políticas de Segurança da Informação, análise de lacunas (Gap Analysis), gerenciamento de ativos e matrizes de riscos organizacionais.
-   * **Acesse a Trilha:** [📂 Explorar Pasta ISO 27001](https://github.com/michaelrodrigues83/portifolio-de-estudos-grc/tree/main/ISO-27001-Udemy)
+   * **Acesse a Trilha:** [📂 Explorar Pasta ISO 27001](https://github.com)
 
 2. **Privacidade e Proteção de Dados (LGPD):**
    * **Curso Oficial:** *LGPD: O Essencial* via Data Privacy Brasil.
    * **Foco Prático:** Critérios de incidência e escopo (Art. 3º e 4º), proteção de dados pessoais sensíveis de saúde, impactos do Efeito Mosaico na anonimização (Art. 12) e abordagem consequencialista.
-   * **Acesse a Trilha:** [📂 Explorar Pasta LGPD](https://github.com/michaelrodrigues83/portifolio-de-estudos-grc/tree/main/LGPD-Data-Privacy/Data-Privacy-Brasil)
+   * **Acesse a Trilha:** [📂 Explorar Pasta LGPD](https://github.com)
 
 3. **Defesa Cibernética & Operações de Segurança (SOC):**
    * **Trilha Oficial:** *Junior Cybersecurity Analyst* via Cisco Networking Academy.
    * **Foco Prático:** Engenharia de redes seguras, cálculo de sub-redes corporativas, topologias em cascata no Cisco Packet Tracer e relatórios de inteligência de ameaças com análise forense de incidentes de Phishing.
-   * **Acesse a Trilha:** [📂 Explorar Repositório Cisco](https://github.com/michaelrodrigues83/cisco-cybersecurity-junior-analyst)
+   * **Acesse a Trilha:** [📂 Explorar Repositório Cisco](https://github.com)
 
 4. **Operações e Automação de Segurança com Google Cloud:**
    * **Certificação Profissional:** *Google Cybersecurity Professional Certificate* via Coursera.
    * **Foco Prático:** Desenvolvimento de scripts de automação defensiva com Python 3, manipulação de arquivos lógicos em ambiente Linux, consultas estruturadas de dados com SQL e análise/triagem de logs através de ferramentas SIEM (Splunk e Chronicle).
-   * **Acesse a Trilha:** [📂 Explorar Repositório Google](https://github.com/michaelrodrigues83/Projeto-Jornada-de-Ciberseguranca-Google)
-
-
+   * **Acesse a Trilha:** [📂 Explorar Repositório Google](https://github.com)
 
 ---
 
