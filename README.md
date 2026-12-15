@@ -12,7 +12,7 @@ Meu foco é GRC, com base forte de estudos também em governança de IA e prepar
 
 ## Certificados e estudos concluídos
 - ISO/IEC 42001 AI Governance Fundamentals — Certiprof
-- ISO/IEC 27001 — curso preparatório EXIN ISFS — Udemy
+- ISO/IEC 27001 — Preparatório para certificação EXIN ISFS — Udemy
 - LGPD Essencial — Data Privacy Brasil
 - Princípios da Ética na Era da Inteligência Artificial — FGV
 - Google Cybersecurity — cursos 1 a 4 concluídos
