@@ -12,7 +12,12 @@ Meu foco é GRC, com base forte de estudos também em governança de IA e prepar
 - [Analisador de logs de autenticação](https://github.com/michaelrodrigues83/analisador-logs-autenticacao) — Python para detectar força bruta e mostrar alertas no terminal. O que aprendi: ler log com calma e separar tentativa de ataque de erro comum de senha.
 - [Jornada Google Cybersecurity](https://github.com/michaelrodrigues83/Projeto-Jornada-de-Ciberseguranca-Google) — SIEM, Linux, Python, SQL e análise de riscos. O que aprendi: a base técnica de redes e sistemas é o que sustenta uma análise de risco bem feita.
 
-## Certificados e estudos concluídos
+## Credenciais e certificados concluídos
+
+**Credencial**
+- Safety & Security (DL-00-D02) — OpenEDG, credencial foundational, emitida em 13/10/2026
+
+**Certificados de curso e estudos concluídos**
 - ISO/IEC 42001 AI Governance Fundamentals — Certiprof
 - ISO/IEC 27001 — Preparatório para certificação EXIN ISFS — Udemy
 - LGPD Essencial — Data Privacy Brasil
