@@ -30,6 +30,7 @@ Meu foco é GRC, com base forte de estudos também em governança de IA e prepar
 - Google Cybersecurity — curso 5 em andamento
 - Inglês intensivo
 - Comissão de reativação do Diretório Acadêmico da Fatec Araraquara, como presidente provisório da comissão
+- Cisco Networking Academy — trilha Analista de Cibersegurança Júnior em andamento
 
 ## Contato
 - LinkedIn: https://www.linkedin.com/in/michael-hernandes-rodrigues-4b092b283
