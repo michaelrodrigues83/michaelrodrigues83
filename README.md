@@ -7,7 +7,7 @@ Meu foco é GRC, com base forte de estudos também em governança de IA e prepar
 ## Projetos em destaque
 - [Portfólio de estudos em GRC](https://github.com/michaelrodrigues83/portifolio-de-estudos-grc) — ISO 27001, LGPD, gestão de riscos e governança.
 - [Análise de risco de mídia](https://github.com/michaelrodrigues83/grc-media-risk-analysis) — estudo de caso GRC com ISO 27001, LGPD e NIST CSF.
-- [Analisador de logs de autenticação](https://github.com/michaelrodrigues83/analisador-logs-autenticacao) — Python para detectar força bruta e gerar relatório.
+- [Analisador de logs de autenticação](https://github.com/michaelrodrigues83/analisador-logs-autenticacao) — Python para detectar força bruta e mostrar alertas no terminal.
 - [Jornada Google Cybersecurity](https://github.com/michaelrodrigues83/Projeto-Jornada-de-Ciberseguranca-Google) — SIEM, Linux, Python, SQL e análise de riscos.
 
 ## Certificados e estudos concluídos
