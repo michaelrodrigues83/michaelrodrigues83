@@ -35,3 +35,16 @@ Meu foco é GRC, com base forte de estudos também em governança de IA e prepar
 ## Contato
 - LinkedIn: https://www.linkedin.com/in/michael-hernandes-rodrigues-4b092b283
 - E-mail: michael.rodrigues2312@gmail.com
+
+
+## Outros cursos e participações
+
+- Começando com o Cisco Packet Tracer — Cisco Networking Academy, 31/08/2026
+- Sensibilização para a Segurança Digital — Cisco, 20/09/2026
+- FatecSeg VI Congresso — 06 a 10/11/2026, 12h
+- FatecTechDay — 07/11/2026, 5h
+- Imersão Dados com Python II — Alura, 13/02/2026
+- Capacita+ Gemini — Google Cloud, 25/09/2026
+- Lifelong Learning 2026 — Certiprof, nov/2026
+- Cisco Networking Academy Learn-A-Thon 2026 — out/2026
+- Digital Safety and Security Awareness — Cisco, set/2026
