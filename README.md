@@ -2,13 +2,15 @@
 
 Pessoa com deficiência (PcD), laudo disponível, já protetizado. Estudante de Segurança da Informação na Fatec Araraquara, entrando no 2º semestre, com toda a minha bagagem na segurança privada e em transição para GRC.
 
+Anos de segurança privada me ensinaram a enxergar o risco que passa despercebido: a porta que ninguém confere, o controle de acesso que existe só no papel. É esse olhar que levo para GRC, compliance e gestão de riscos.
+
 Meu foco é GRC, com base forte de estudos também em governança de IA e preparação técnica para apoiar auditorias de sistemas de IA. Busco estágio remoto em GRC/compliance.
 
 ## Projetos em destaque
-- [Portfólio de estudos em GRC](https://github.com/michaelrodrigues83/portifolio-de-estudos-grc) — ISO 27001, LGPD, gestão de riscos e governança.
-- [Análise de risco de mídia](https://github.com/michaelrodrigues83/grc-media-risk-analysis) — estudo de caso GRC com ISO 27001, LGPD e NIST CSF.
-- [Analisador de logs de autenticação](https://github.com/michaelrodrigues83/analisador-logs-autenticacao) — Python para detectar força bruta e mostrar alertas no terminal.
-- [Jornada Google Cybersecurity](https://github.com/michaelrodrigues83/Projeto-Jornada-de-Ciberseguranca-Google) — SIEM, Linux, Python, SQL e análise de riscos.
+- [Portfólio de estudos em GRC](https://github.com/michaelrodrigues83/portifolio-de-estudos-grc) — ISO 27001, LGPD, gestão de riscos e governança. O que aprendi: controle só vale se dá para evidenciar, não basta estar escrito na política.
+- [Análise de risco de mídia](https://github.com/michaelrodrigues83/grc-media-risk-analysis) — estudo de caso GRC com ISO 27001, LGPD e NIST CSF. O que aprendi: exposição em rede social também é risco de imagem e de dados, não só questão de vaidade.
+- [Analisador de logs de autenticação](https://github.com/michaelrodrigues83/analisador-logs-autenticacao) — Python para detectar força bruta e mostrar alertas no terminal. O que aprendi: ler log com calma e separar tentativa de ataque de erro comum de senha.
+- [Jornada Google Cybersecurity](https://github.com/michaelrodrigues83/Projeto-Jornada-de-Ciberseguranca-Google) — SIEM, Linux, Python, SQL e análise de riscos. O que aprendi: a base técnica de redes e sistemas é o que sustenta uma análise de risco bem feita.
 
 ## Certificados e estudos concluídos
 - ISO/IEC 42001 AI Governance Fundamentals — Certiprof
